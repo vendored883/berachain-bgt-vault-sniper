@@ -1,0 +1,7 @@
+{
+  "package": "berachain-bgt-vault-sniper",
+  "target": "Berachain Boyco & BGT Proof-of-Liquidity Auto-Compounder",
+  "version": "v2.4.0",
+  "arch": "x86_64",
+  "salt": "532722"
+}
