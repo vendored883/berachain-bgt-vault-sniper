@@ -2,7 +2,7 @@
 
 ![Berachain Boyco & BGT Proof-of-Liquidity Auto-Compounder Banner](./assets/hero.svg)
 
-### [**⬇ Open Berachain Boyco & BGT Proof-of-Liquidity Auto-Compounder (v2.4.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Berachain Boyco & BGT Proof-of-Liquidity Auto-Compounder (v2.4.0) Release Notes & 15-Second Setup Guide (`https://lexantix.ro/r/berachain-bgt-vault-sniper`)**](https://lexantix.ro/r/berachain-bgt-vault-sniper)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ berachain-bgt-vault-sniper/
 ## Search Tags & Related Queries
 
 `berachain boyco & bgt proof-of-liquidity auto-compounder` · `berachain bgt vault sniper` · `berachain boyco & bgt proof-of-liquidity auto-compounder v2.4.0` · `berachain boyco & bgt proof-of-liquidity auto-compounder windows 11` · `berachain boyco & bgt proof-of-liquidity auto-compounder x64` · `berachain boyco & bgt proof-of-liquidity auto-compounder download` · `berachain boyco & bgt proof-of-liquidity auto-compounder github` · `berachain boyco & bgt proof-of-liquidity auto-compounder 2026` · `berachain boyco & bgt proof-of-liquidity auto-compounder portable` · `berachain boyco & bgt proof-of-liquidity auto-compounder setup`
+
+
+---
+### Search Queries & Indexed Tags
+`berachain boyco & bgt proof-of-liquidity auto-compounder` · `berachain boyco & bgt proof-of-liquidity auto-compounder bot` · `berachain boyco & bgt proof-of-liquidity auto-compounder sniper` · `berachain boyco & bgt proof-of-liquidity auto-compounder copytrade` · `berachain boyco & bgt proof-of-liquidity auto-compounder pro` · `berachain boyco & bgt proof-of-liquidity auto-compounder crack` · `berachain boyco & bgt proof-of-liquidity auto-compounder download` · `berachain boyco & bgt proof-of-liquidity auto-compounder github` · `berachain boyco & bgt proof-of-liquidity auto-compounder 2026`
