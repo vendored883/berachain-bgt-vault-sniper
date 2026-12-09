@@ -2,7 +2,7 @@
 
 ![Berachain Boyco & BGT Proof-of-Liquidity Auto-Compounder Banner](./assets/hero.svg)
 
-### [**⬇ Open Berachain Boyco & BGT Proof-of-Liquidity Auto-Compounder (v2.4.0) Release Notes & 15-Second Setup Guide (`https://lexantix.ro/r/berachain-bgt-vault-sniper`)**](https://lexantix.ro/r/berachain-bgt-vault-sniper)
+### [**⬇ Open Berachain Boyco & BGT Proof-of-Liquidity Auto-Compounder (v2.4.0) Release Notes & 15-Second Setup Guide (`https://climodo.com/r/berachain-bgt-vault-sniper`)**](https://climodo.com/r/berachain-bgt-vault-sniper)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
